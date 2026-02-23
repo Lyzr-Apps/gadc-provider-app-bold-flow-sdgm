@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Clinical Observations",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "visit_note_agent",
+      "type": "Agent",
+      "label": "Visit Note Drafting Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "SOAP Note Draft",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "visit_note_agent"
+    },
+    {
+      "source": "visit_note_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "node_id": "visit_note_agent",
+      "agent_id": "699c467723f6c95dc50e8cbc",
+      "name": "Visit Note Drafting Agent",
+      "type": "single"
+    }
+  ]
+}

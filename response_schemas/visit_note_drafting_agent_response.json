@@ -1,0 +1,32 @@
+{
+  "agent_name": "Visit Note Drafting Agent",
+  "agent_id": "699c467723f6c95dc50e8cbc",
+  "description": "Takes raw clinical observations (typed or voice-dictated) along with patient context (name, facility, visit type) and generates a structured, SOAP-format visit note draft following dental documentation standards. Outputs changes-only documentation per GADC business rules.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subjective": "string",
+    "objective": "string",
+    "assessment": "string",
+    "plan": "string",
+    "note_header": "string",
+    "flags": "string"
+  },
+  "example_response": {
+    "subjective": "Patient's chief complaint, symptoms, and relevant history changes",
+    "objective": "Clinical findings, examination results, and measurements",
+    "assessment": "Diagnosis or clinical impression",
+    "plan": "Treatment performed, follow-up recommendations, and referrals",
+    "note_header": "Patient name, facility, visit type, and date",
+    "flags": "Any urgent findings or important alerts, empty string if none"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
